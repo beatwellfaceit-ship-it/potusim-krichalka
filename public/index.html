@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Потусим — Кричалка</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="wrap">
+<header><div class="logo">🎤 ПОТУСИМ</div><div class="tag">ГОЛОСОВАЯ ГОНКА</div></header>
+<section id="host" class="panel">
+<div class="topline"><div><div class="eyebrow">ЭКРАН ВЕДУЩЕГО</div><h1>Сканируй и залетай в гонку!</h1><p>Чем громче кричишь в телефон — тем быстрее едет твоя машина.</p></div><div class="pinbox"><small>PIN-КОД ИГРЫ</small><strong id="pin">----</strong><div id="joinurl">Создаём комнату…</div></div></div>
+<div class="toolbar"><span>Участники: <b id="count">0</b> / 150</span><button id="bots">+10 ботов</button><button id="remove">Убрать ботов</button><button id="start" class="primary">Старт ▶</button></div>
+<div class="track" id="track"><div class="finish">ФИНИШ</div><div id="cars"></div></div>
+<div class="settings"><label>Трасса <select id="tracklen"><option value="short">Короткая</option><option value="normal" selected>Обычная</option><option value="long">Длинная</option></select></label><label>Чувствительность <select id="sens"><option value="low">Низкая</option><option value="normal" selected>Обычная</option><option value="high">Высокая</option></select></label></div>
+<div id="status" class="status">Ждём первых гонщиков…</div><h2>🏆 Лидеры</h2><ol id="leaders"></ol>
+</section>
+<section id="player" class="panel hidden">
+<div class="eyebrow">ТЫ УЧАСТВУЕШЬ В ГОНКЕ</div><h1>Готов кричать?</h1><p>Разреши доступ к микрофону. Чем громче кричишь, тем быстрее едет твоя машина!</p>
+<div class="joinform"><input id="code" placeholder="PIN-код" maxlength="4" inputmode="numeric"><input id="name" placeholder="Твоё имя" maxlength="18"><button id="join" class="primary">Войти в гонку</button></div>
+<button id="mic" class="mic hidden">🎤 ВКЛЮЧИТЬ МИКРОФОН</button><div class="meter"><div id="meterfill"></div></div><div id="playerstatus">Введи PIN-код с экрана ведущего.</div>
+</section><footer>Потусим · Кричалка <span>Играйте громко, но берегите голос ❤️</span></footer></main>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script></body></html>
